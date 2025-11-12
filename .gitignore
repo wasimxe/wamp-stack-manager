@@ -1,0 +1,74 @@
+# Windows specific
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# PowerShell
+*.ps1~
+*.psm1~
+
+# Installed WAMP components (these are downloaded by installer)
+bin/apache/
+bin/php/
+bin/mysql/
+bin/composer/composer.phar
+
+# Data directories (user data should not be committed)
+data/
+
+# Log files
+logs/
+*.log
+
+# Temporary installation files
+temp_install/
+
+# Virtual host configurations (user-specific)
+vhost/*.conf
+!vhost/.gitkeep
+
+# SSL certificates (user-generated)
+config/ssl/
+!config/ssl/.gitkeep
+
+# Configuration files with sensitive data
+config/apache/httpd.conf
+config/mysql/my.ini
+
+# User workspace (keep structure, not content)
+# Users should manage their own projects
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# System files
+.DS_Store
+
+# Backup files
+*.bak
+*.backup
+*_backup.*
+
+# Test files
+test_*.ps1
+debug_*.ps1
+
+# Node modules if using Node.js
+node_modules/
+
+# Composer vendor (if using Composer projects)
+vendor/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Claude Code and GitHub workflows
+.claude/
+.github/
